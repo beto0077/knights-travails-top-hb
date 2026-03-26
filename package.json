@@ -1,0 +1,31 @@
+{
+  "name": "knights-travails-top-hb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier . --write"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beto0077/knights-travails-top-hb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/beto0077/knights-travails-top-hb/issues"
+  },
+  "homepage": "https://github.com/beto0077/knights-travails-top-hb#readme",
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.2",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "globals": "^17.4.0",
+    "jest": "^30.3.0",
+    "prettier": "3.8.1"
+  }
+}
